@@ -1,0 +1,295 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f5f9;
+  color: #172033;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.loading-screen,
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.loading-screen {
+  flex-direction: column;
+}
+
+.login-screen {
+  background: #e8eef5;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 38px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.login-card h1 {
+  margin: 0;
+  text-align: center;
+  color: #17365d;
+  font-size: 30px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #64748b;
+  margin: 10px 0 30px;
+}
+
+.login-card label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: bold;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.login-button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #17365d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-error {
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+.top-header {
+  background: #17365d;
+  color: white;
+  padding: 22px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.top-header h1 {
+  margin: 0;
+  font-size: 27px;
+}
+
+.top-header p {
+  margin: 6px 0 0;
+  color: #dbeafe;
+}
+
+.logout-button {
+  padding: 12px 22px;
+  border: 1px solid white;
+  border-radius: 7px;
+  background: transparent;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.main-navigation {
+  display: flex;
+  gap: 10px;
+  padding: 14px 25px;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.nav-button {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 7px;
+  background: #e2e8f0;
+  color: #334155;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-button.active {
+  background: #17365d;
+  color: white;
+}
+
+.dashboard {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px;
+}
+
+.dashboard h2 {
+  margin: 5px 0 22px;
+  font-size: 25px;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.summary-card span {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.summary-card strong {
+  font-size: 34px;
+}
+
+.total-card {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.vacant-card {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.occupied-card {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.room-section {
+  margin-bottom: 30px;
+}
+
+.room-section h3 {
+  padding-bottom: 12px;
+  border-bottom: 2px solid #cbd5e1;
+  font-size: 20px;
+}
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(130px, 1fr));
+  gap: 20px;
+}
+
+.room-tile {
+  min-height: 135px;
+  border: 3px solid rgba(0, 0, 0, 0.08);
+  border-radius: 13px;
+  font-size: 58px;
+  font-weight: 900;
+  color: #000000;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.room-tile:hover {
+  transform: scale(1.03);
+}
+
+.room-tile.vacant {
+  background: #22c55e;
+}
+
+.room-tile.occupied {
+  background: #ef4444;
+}
+
+.room-instruction {
+  margin: 25px 0;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  color: #475569;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .top-header {
+    padding: 18px;
+  }
+
+  .top-header h1 {
+    font-size: 21px;
+  }
+
+  .main-navigation {
+    padding: 12px;
+  }
+
+  .nav-button {
+    flex: 1;
+    padding: 12px 8px;
+    font-size: 12px;
+  }
+
+  .dashboard {
+    padding: 16px;
+  }
+
+  .summary-cards {
+    gap: 8px;
+  }
+
+  .summary-card {
+    padding: 12px 8px;
+  }
+
+  .summary-card span {
+    font-size: 12px;
+  }
+
+  .summary-card strong {
+    font-size: 27px;
+  }
+
+  .room-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .room-tile {
+    min-height: 115px;
+    font-size: 48px;
+  }
+
+  .login-card {
+    padding: 25px;
+  }
+}
